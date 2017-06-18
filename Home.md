@@ -8,3 +8,9 @@ provided 表示 dependency 只有在 compile 的时候才会被添加到 classpa
 系统本身是有 classpath ， 系统的 classpath 中的依赖，程序在应用的时候都是可以使用的。我举个例子：
 
 spark-core-XXX.jar 经常被写成 provided scope, 这导致你可以使用
+
+
+site
+
+- java 中有 javadoc, scala 有 scaladoc, python 有 sphinx, c 有 doxygen。
+- mvn site 中也能产生文档。那么 javadoc, scaladoc 产生的文档和 mvn site 产生的文档有何不同： scaladoc, javadoc 可以根据源码中的注释生成 api 文档， 而 mvn site 必须使用 javadoc, scaladoc 这些工具从源码的注释中产生文档。
